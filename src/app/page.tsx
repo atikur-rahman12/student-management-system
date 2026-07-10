@@ -1,7 +1,10 @@
-import Image from "next/image";
+import Hero from "@/components/Hero";
+
 
 export default function Home() {
   return (
-   <div>Student Management System</div>
+   <div>
+    <Hero />
+   </div>
   );
 }
