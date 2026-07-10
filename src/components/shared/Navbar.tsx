@@ -92,14 +92,14 @@ export default function Navbar() {
               {!isLoggedIn ? (
                 <>
                   <Link
-                    href="/login"
+                    href="/sign-in"
                     className="flex items-center gap-1.5 px-4 py-2 text-sm font-medium text-slate-700 hover:text-emerald-600 transition-colors dark:text-slate-300 dark:hover:text-emerald-400"
                   >
                     <LogIn className="h-4 w-4" />
                     Login
                   </Link>
                   <Link
-                    href="/register"
+                    href="/sign-up"
                     className="flex items-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2 text-sm font-medium text-white shadow-md shadow-emerald-500/20 hover:bg-emerald-700 transition-all hover:shadow-lg hover:shadow-emerald-500/30"
                   >
                     <UserPlus className="h-4 w-4" />
@@ -191,14 +191,14 @@ export default function Navbar() {
               {!isLoggedIn ? (
                 <div className="grid grid-cols-2 gap-3">
                   <Link
-                    href="/login"
+                    href="/sign-in"
                     onClick={toggleMenu}
                     className="flex items-center justify-center gap-1.5 rounded-xl border border-slate-200 px-4 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:text-slate-300 dark:hover:bg-slate-900"
                   >
                     <LogIn className="h-4 w-4" /> Login
                   </Link>
                   <Link
-                    href="/register"
+                    href="/sign-up"
                     onClick={toggleMenu}
                     className="flex items-center justify-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2.5 text-sm font-medium text-white shadow-sm hover:bg-emerald-700"
                   >

@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { Quote, Star, ArrowUpRight, GraduationCap } from "lucide-react";
 
 // Mock Data for Success Stories
@@ -44,7 +43,7 @@ export default function SuccessStories() {
   return (
     <section className="relative overflow-hidden bg-slate-50 py-20 dark:bg-slate-900 lg:py-24">
       {/* Decorative Blur Effect */}
-      <div className="absolute -right-40 top-40 -z-10 h-[400px] w-[400px] rounded-full bg-emerald-500/5 blur-3xl dark:bg-emerald-500/10" />
+      <div className="absolute -right-40 top-40 -z-10 h-100 w-100 rounded-full bg-emerald-500/5 blur-3xl dark:bg-emerald-500/10" />
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
@@ -55,7 +54,7 @@ export default function SuccessStories() {
           </div>
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
             Stories That Inspire Our{" "}
-            <span className="bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent dark:from-emerald-400 dark:to-teal-300">
+            <span className="bg-linear-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent dark:from-emerald-400 dark:to-teal-300">
               Community
             </span>
           </h2>
@@ -88,7 +87,7 @@ export default function SuccessStories() {
 
                 {/* Testimonial Text */}
                 <p className="mt-6 text-sm leading-relaxed text-slate-600 dark:text-slate-300 italic">
-                  "{story.quote}"
+                  {story.quote}
                 </p>
               </div>
 
